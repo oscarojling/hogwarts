@@ -1,0 +1,18 @@
+@import url("https://fonts.googleapis.com/css2?family=Cookie&family=Henny+Penny&display=swap");
+
+.header {
+  background-color: #740001;
+  display: flex;
+  justify-content: center;
+  flex-direction: column;
+  gap: 2px;
+  padding-bottom: 16px;
+  position: relative;
+}
+
+.title {
+  font-size: 4rem;
+  text-align: center;
+  color: #d3a625;
+  font-family: "Henny Penny", system-ui;
+}

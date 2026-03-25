@@ -1,0 +1,8 @@
+.books {
+  flex: 0 0 calc(25% - 16px * 3 / 4);
+  border: 1px solid #d3a625;
+  color: #740001;;
+  border-radius: 10px;
+  padding: 16px;
+  text-decoration: none;
+}
